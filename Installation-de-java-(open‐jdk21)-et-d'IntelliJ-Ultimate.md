@@ -16,4 +16,5 @@ Lien pour télécharger ToolBox : [https://www.jetbrains.com/fr-fr/toolbox-app/]
 ## Installer IntelliJ Ultimate avec ToolBox
 
 Lancer *JetBrains ToolBox*, une fenêtre devrait apparaître en bas à gauche de votre écran :
+![Image de la fenêtre ToolBox](images/toolbox-view.png  =250x300)
 <img alt="Image de la fenêtre ToolBox" src="images/toolbox-view.png">
