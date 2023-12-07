@@ -1,3 +1,17 @@
+# Installation de Java version 21 LTS (Long Term Support)
+
+## Choix de l'implémentation  
+
+Il existe plusieurs implémentation de java, l'une des plus utilisée est open-jdk, qui est open-source. C'est cette implémentation que nous allons installer.  
+Utiliser ce lien pour aller sur la page des téléchargement pour le JDK (Java Development Kit) version 21 (choisir la version qui correspond à son système d'exploitation): [https://jdk.java.net/21/](https://jdk.java.net/21/)  
+
+## Installation de java (pour Windows)
+
+### Extraire et choisir l'emplacement d'installation
+
+### Mettre à jour les variables d'environnement
+
+
 # Installation d'IntelliJ Ultimate
 
 ## Créer un compte JetBrains avec une licence étudiant  
@@ -12,13 +26,13 @@ Lien pour télécharger ToolBox : [https://www.jetbrains.com/fr-fr/toolbox-app/]
 
 ## Installer IntelliJ Ultimate avec ToolBox  
 
-Lancer *JetBrains ToolBox*, une fenêtre devrait apparaître en bas à gauche de votre écran :  
+Lancer **JetBrains ToolBox**, une fenêtre devrait apparaître en bas à gauche de votre écran :  
   
 <img alt="Image de la fenêtre ToolBox" src="images/toolbox-view.png" width="300">
   
-Dans la liste, chercher IntelliJ IDEA Ultimate (éviter Community Edition, votre licence étudiant vous donne accès à Ultimate qui présente plus de fonctionnalités) :  
+Dans la liste, chercher IntelliJ IDEA Ultimate et **cliquer sur installer** (éviter Community Edition, votre licence étudiant vous donne accès à Ultimate qui présente plus de fonctionnalités) :  
   
-<img alt="Image de la fenêtre ToolBox" src="images/toolbox-view.png" width="300">
+<img alt="Image de l'élément qui permet l'installation d'Intellij" src="images/installer-intellij.png" width="400">
 
 
 
