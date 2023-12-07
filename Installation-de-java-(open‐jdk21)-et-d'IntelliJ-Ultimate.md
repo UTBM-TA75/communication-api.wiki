@@ -11,3 +11,8 @@ Remplissez ce formulaire pour créer un compte avec votre adresse en @utbm pour 
 JetBrains ToolBox est un utilitaire qui facilite l'installation des différents IDE proposé par JetBrains. Votre nouvelle licence étudiante vous donne accès à tous les outils conçu par JetBrains (IntelliJ pour java, PyCharm pour python, WebStorm pour javascript, etc.)
 
 Lien pour télécharger ToolBox : [https://www.jetbrains.com/fr-fr/toolbox-app/](https://www.jetbrains.com/fr-fr/toolbox-app/)
+
+
+## Installer IntelliJ Ultimate avec ToolBox
+
+Lancer *JetBrains ToolBox*, une fenêtre devrait apparaître en bas à gauche de votre écran
