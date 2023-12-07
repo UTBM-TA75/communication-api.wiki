@@ -14,3 +14,5 @@ Lien pour télécharger ToolBox : [https://www.jetbrains.com/fr-fr/toolbox-app/]
 
 Lancer *JetBrains ToolBox*, une fenêtre devrait apparaître en bas à gauche de votre écran :  
 <img alt="Image de la fenêtre ToolBox" src="images/toolbox-view.png" style="width:500px;height:600px;">
+
+![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
